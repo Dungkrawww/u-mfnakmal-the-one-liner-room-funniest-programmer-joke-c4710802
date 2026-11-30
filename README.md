@@ -10,7 +10,7 @@ Entry for the make.fun competition "The One-Liner Room: Funniest Programmer Joke
 
 > I renamed the bug "legacy behavior" and got a promotion for the documentation.
 
-80 characters, one sentence. The joke is the double turn: renaming a bug "legacy behavior" is already a dodge every programmer recognises — and the kicker is that the documentation of the dodge, not the fix, earned the promotion.
+78 characters, one sentence. The joke is the double turn: renaming a bug "legacy behavior" is already a dodge every programmer recognises — and the kicker is that the documentation of the dodge, not the fix, earned the promotion.
 
 Judging angle (judge criteria in order): a first-person line any programmer recognises from their own week (#1); the laugh lands on the last few words — "for the documentation" (#2); clear on first read, no explanation needed (#3); sounds like something a person would actually say out loud (#4); every word carries the joke — nothing can be cut without losing it (#5). It avoids the oldest excuses in the book: no "worked on my machine", no "someone pushed to prod", no "it's not a bug, it's a feature".
 
